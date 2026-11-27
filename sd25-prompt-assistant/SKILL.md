@@ -7,6 +7,8 @@ description: Create, optimize, teach, review, and debug Seedance 2.5 prompts for
 
 Convert user intent into controlled, submission-ready prompts. Teach when asked, preserve the user's story, and never call a generation API.
 
+Tutorial: https://github.com/kremdigital/page-sd25-tuts
+
 ## Select the command
 
 The umbrella skill command is `sd25-prompt-assistant`. Install the separate skills with these names when individual slash-menu entries are required:

@@ -23,6 +23,10 @@ When advice conflicts, prefer the current official ModelArk contract. Treat comm
 - Higgsfield Complete Prompting Guide: https://higgsfield.ai/blog/seedance-2-5-prompting-guide
 - Independent `sd25-pe` adaptation: https://github.com/minstorylab/sd25-pe/blob/main/SKILL.md
 
+## Tutorial
+
+- Seedance Prompt School, private tutorial repository: https://github.com/kremdigital/page-sd25-tuts
+
 ## Compatibility sources
 
 - Agent Skills open format and local discovery are used without host-specific frontmatter or mandatory commands.
